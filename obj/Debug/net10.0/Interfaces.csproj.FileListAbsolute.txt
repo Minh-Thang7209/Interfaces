@@ -1,0 +1,14 @@
+/Users/thang1/Interfaces/bin/Debug/net10.0/Interfaces
+/Users/thang1/Interfaces/bin/Debug/net10.0/Interfaces.deps.json
+/Users/thang1/Interfaces/bin/Debug/net10.0/Interfaces.runtimeconfig.json
+/Users/thang1/Interfaces/bin/Debug/net10.0/Interfaces.dll
+/Users/thang1/Interfaces/bin/Debug/net10.0/Interfaces.pdb
+/Users/thang1/Interfaces/obj/Debug/net10.0/Interfaces.GeneratedMSBuildEditorConfig.editorconfig
+/Users/thang1/Interfaces/obj/Debug/net10.0/Interfaces.AssemblyInfoInputs.cache
+/Users/thang1/Interfaces/obj/Debug/net10.0/Interfaces.AssemblyInfo.cs
+/Users/thang1/Interfaces/obj/Debug/net10.0/Interfaces.csproj.CoreCompileInputs.cache
+/Users/thang1/Interfaces/obj/Debug/net10.0/Interfaces.dll
+/Users/thang1/Interfaces/obj/Debug/net10.0/refint/Interfaces.dll
+/Users/thang1/Interfaces/obj/Debug/net10.0/Interfaces.pdb
+/Users/thang1/Interfaces/obj/Debug/net10.0/Interfaces.genruntimeconfig.cache
+/Users/thang1/Interfaces/obj/Debug/net10.0/ref/Interfaces.dll
